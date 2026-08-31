@@ -19,6 +19,8 @@ Vue.js
 Tailwind CSS
 Vite
 
+Live Link: https://traffic-light-vue.vercel.app
+
 
 The project displays a simple traffic light in the center of the page. The active light changes automatically every 5 seconds.
 
